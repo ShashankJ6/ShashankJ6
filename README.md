@@ -1,4 +1,4 @@
-## Hi, I'm Shashank 👋
+## Hi, I'm Shashank
 
 B.Sc. Computer Science student at TU Munich.
 
